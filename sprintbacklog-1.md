@@ -25,7 +25,7 @@ Denna vecka kommer jag fortsätta att implementera grundläggande funktionallite
 
 
 
-Kraven finns mer utförligt beskrivna under Baskrav
+Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
 
 
 
