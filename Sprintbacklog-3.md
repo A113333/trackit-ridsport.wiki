@@ -1,12 +1,16 @@
-**Sprint backlog Analys av föregående iteration:**
+**Sprint backlog Analys av föregående iteration:** Förra veckan gick bra, och jag fick rätt mycket gjort. Appen är nu till stor del en spa appklikation. Apiet fungerar som det ska, men behöver fortfarande struktureras upp och snyggas till. Det börjar även bli dags att fundera på om några typer av automatiska tester skall införas. 
+Just nu är all testning manuel, allt testas i webbläsaren som om appen faktiskt användes, tillsmans med mycket loggning för att hitta buggar.  
+Postman har även andvändes en hel del för testning av API.
+
 
 
 ## Plannering
 | Krav	  | Uppgift	  | Skattad tid  | Verklig tid  |Status   |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| 3  | slutföra alla planneringsrelaterade baskrav  | 2  |   |   |
+| SPA |Färdigställa det nytillkommna SPA baskravet   | 10  |   |   |
+|1.3   |Påbörja den visuella representationen av en häst   | 5  |   |   |
+|NAV  |Design samt implementering av navigationen,    | 7  |   |   |
 |    | Totalt denna itteration:||Projekttotal: ||  
 
 Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
@@ -15,3 +19,4 @@ Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333
 
 
 **Kommentarer till planeringen:**
+Tycker det är fruktansvärt svårt för mig att uppskatta hur lång tid det är rimligt att saker och ting skall ta
