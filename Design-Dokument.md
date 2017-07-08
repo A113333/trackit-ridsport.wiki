@@ -13,15 +13,16 @@ När användaren klickar på "home":
 |Skall visa veckodagar   |  Ja |
 |Ska visa hela veckor   | Ja  |
 |Default vald dag skall vara idag    | Ja  |
-| Skall visa "dagens info" för vald dag   | Nej  |
+| Skall visa "dagens info" för vald dag   | Ja  |
 
 
 
 | Krav: Dagens Info |  Färdigt? |
 |---|---|
-| Visa alla dagens event  |   |
-| Visa knapp för "logga träning"  |   |
-|  Om logg finns visa samanfattning |   |
+| Visa alla dagens event  | Ja  |
+| Visa knapp för "logga träning"  | Ja  |
+| Visa knapp för "Skapa planering"  | Ja  |
+|  Om logg finns visa samanfattning | Nej  |
 
 
 
@@ -35,17 +36,32 @@ När användaren klickar på horses skall systemet:
 6. Den färdiga vyn presenteras för användaren.
 
 
-
-
-
-
-
-
-
-
-
 | Krav  |  Färdigt? |
 |---|---|
 |   |   |
 |   |   |
 |   |   |
+
+
+Sub nav AddPlan
+beroende på varifrån usern kommer skall addPlan se olika ut.
+Variation 1:
+Usern klickar på AddPlan ifrån Home calendern:
+1. Systemet presenterar addPlan viewn, med datumet valt till det datum som var markerat i kalendern.
+
+Variation 2:
+Användaren klickar på addPlan i "horseView"
+1. Systemet presenterar addPlan viewn med hästen förvald
+
+AddPlan template: 
+| Krav  |  Färdigt? |
+|---|---|
+|Beroende på varitifrån använderen kommer skall visa val vara förvalda   |   |
+|Man skall kunna välja typ av träning   |   |
+|Man skall kunna välja vilken häst   |   |
+| Man skall kunna välja datum  |   |
+| Man skall kunna lägga till kommentarer  |   |
+| Man skall välja vilka kriterier man vill använda vid loggning  |   |
+| Man skall kunna välja längd på passet  |   |
+| Man skall kunna välja intensitet på passet  |   |
+
