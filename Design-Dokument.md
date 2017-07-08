@@ -65,3 +65,16 @@ AddPlan template:
 | Man skall kunna välja längd på passet  |   |
 | Man skall kunna välja intensitet på passet  |   |
 
+Funktion AddPlanBtn:
+1. Skall kunna anropas med datum, häst, userObj, HorseArr
+2.Skall lägga till en onclick function till ".addPlanBtn"
+
+
+Design Kring hur kriterier skall sparas:
+
+Varje häst skall ha en array med objects som innehåller typ av träning och de kriterier ryttaren valt för denna typ.
+Denna array se ut som följer
+{type:hoppning,
+crit1: "takt",
+crit2: "känstla,
+osv: "osv", 
