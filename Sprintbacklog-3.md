@@ -7,11 +7,11 @@ Postman har även andvändes en hel del för testning av API.
 ## Plannering
 | Krav	  | Uppgift	  | Skattad tid  | Verklig tid  |Status   |
 |---|---|---|---|---|
-| 3  | slutföra alla planneringsrelaterade baskrav  | 2  |   |   |
-| SPA |Färdigställa det nytillkommna SPA baskravet   | 10  |   |   |
-|1.3   |Påbörja den visuella representationen av en häst   | 5  |   |   |
-|NAV  |Design samt implementering av navigationen,    | 7  |   |   |
-|    | Totalt denna itteration:||Projekttotal: ||  
+| 3  | slutföra alla planneringsrelaterade baskrav  | 2  | 2  |  ok |
+| SPA |Färdigställa det nytillkommna SPA baskravet   | 10  | 13  | --  |
+|1.3   |Påbörja den visuella representationen av en häst   | 5  | 2  | ok  |
+|NAV  |Design samt implementering av navigationen,    | 7  | 5  | ok |
+|    | Totalt denna itteration:|22|Projekttotal: ||  
 
 Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
 
