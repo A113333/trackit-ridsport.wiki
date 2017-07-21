@@ -4,7 +4,7 @@
 ## Plannering
 | Krav	  | Uppgift	  | Skattad tid  | Verklig tid  |Status   |
 |---|---|---|---|---|
-|   |Implementera visa alla hästar vyn   | 15  |   |   |
+|   |   | 15  |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 |    | Totalt denna itteration:||Projekttotal: ||  
