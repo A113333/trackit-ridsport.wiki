@@ -45,6 +45,21 @@ När användaren klickar på horses skall systemet:
 |   |   |
 |   |   |
 
+AddHorse Skall spara default kriterier valda av användaren:
+Design Kring hur kriterier skall sparas:
+Vid skapandet av en ny häst sätter man standard kriterier. Dessa läggs sedan till till alla de olika typer av "ridpass/träningspass" användaren har. Dessa skall senare gå att anpassa när man t-ex lägger till en ny träning, lägger man till en hoppträning med bedömingskriterierna "hoppa högt", "Takt" så skall de bli nya default för hoppning.
+
+Varje häst skall ha en array med objects som innehåller typ av träning och de kriterier ryttaren valt för denna typ.
+Denna array se ut som följer
+[{type:hoppning,
+crit1: "takt",
+crit2: "känstla,
+osv: "osv", },
+{type:dressyr,
+crit1: "takt",
+crit2: "känstla,
+}]
+
 
 Sub nav AddPlan
 beroende på varifrån usern kommer skall addPlan se olika ut.
@@ -70,7 +85,6 @@ Alts:
 En array med olika alternativen som skall visas. Exemple ["Takt", "Känsla", "Framåtbjudning"]
 
 
-
 AddPlan template: 
 | Krav  |  Färdigt? |
 |---|---|
@@ -83,16 +97,22 @@ AddPlan template:
 | Man skall kunna välja längd på passet  |   |
 | Man skall kunna välja intensitet på passet  |   |
 
-Funktion AddPlanBtn:
+Funktion Show addPlanBtn:
 1. Skall kunna anropas med datum, häst, userObj, HorseArr
-2.Skall lägga till en onclick function till ".addPlanBtn"
+2.Skall lägga till en onclick function till ".PostaddPlanBtn"
+
+onClick PostAddPlanBtn
+Skall vara en funktion som:
+1. Skapar ett nytt event objekt.
+1.1 Detta event objekt skall bestå av { date: 2017-06-06(from date addPLanTemplate),
+ type:"jump traning" (from typeOfEvent addPLanTemplate)
+results: {
+intensitet: 70% intenstiet (from nr  #intensiti addPLanTemplate),
+lenght: 70(nr in minnutes from #lenght addPLanTemplate)
+grade1: critt1grade(from #crit2 addPLanTemplate),
+grade3: critt2grade(from #crit3 addPLanTemplate),
+osv: osv, }
+hur många criteria det är väljs dynamiskt av användaren.
 
 
-Design Kring hur kriterier skall sparas:
 
-Varje häst skall ha en array med objects som innehåller typ av träning och de kriterier ryttaren valt för denna typ.
-Denna array se ut som följer
-{type:hoppning,
-crit1: "takt",
-crit2: "känstla,
-osv: "osv", 
