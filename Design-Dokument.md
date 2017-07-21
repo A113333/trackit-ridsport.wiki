@@ -13,7 +13,7 @@ När användaren klickar på "home":
 |Skall visa veckodagar   |  Ja |
 |Ska visa hela veckor   | Ja  |
 |Default vald dag skall vara idag    | Ja  |
-| Skall visa "dagens info" för vald dag   | Ja  |
+| Dagen skall visas i olika färger beroende på om dagen har/inte har event   | Ja  |
 
 
 
@@ -38,7 +38,10 @@ När användaren klickar på horses skall systemet:
 
 | Krav  |  Färdigt? |
 |---|---|
-|   |   |
+|Skall visa alla hästar med: Namn, profilbild   |Ja   |
+|Om användaren klickar på en av hästarna skall man tas vidare till den hästens view   | Ja  |
+|Skall innehålla en add horse knapp   | Ja  |
+|Skall innehålla en edit horse knapp   | Nej  |
 |   |   |
 |   |   |
 
@@ -50,8 +53,23 @@ Usern klickar på AddPlan ifrån Home calendern:
 1. Systemet presenterar addPlan viewn, med datumet valt till det datum som var markerat i kalendern.
 
 Variation 2:
-Användaren klickar på addPlan i "horseView"
+Användaren klickar på addPlan i "singel horse View"
 1. Systemet presenterar addPlan viewn med hästen förvald
+
+Funktionen addPlan skall gå att anropa med parametrna häst och date. Båda skall vara strings
+
+Funktionen, addSelects för att visa select inputs till addPlan och addHorse:
+Skall gå att anropa med parametrna: 
+Antal kriterier:
+Hur många kriterier selects som skall visas
+
+PreselectedCritts:
+En array med strängar för varje sträng skall en ny select ruta läggas till(standard är 2 ovalda) med det värdet arrayen har som förinvalt.
+
+Alts:
+En array med olika alternativen som skall visas. Exemple ["Takt", "Känsla", "Framåtbjudning"]
+
+
 
 AddPlan template: 
 | Krav  |  Färdigt? |
