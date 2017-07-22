@@ -1,7 +1,7 @@
 Appen kommer vara byggd snarlikt en nativapp, där olika knappar visar olika sidor, appen skall vara en spa app.
 På grund av detta har jag valt att bryta ner min design till "knapp" nivå. Dvs att varje knapp kommer ha en specifik funktion, eller visa en specifik sida
 
-Main nav "Home".
+### Main nav "Home".
 När användaren klickar på "home":
 1. Gör en get request till user
 2. Tar event user objectet och spara den till det lokala user objektet.
@@ -26,7 +26,7 @@ När användaren klickar på "home":
 
 
 
-Main nav "Horses"
+### Main nav "Horses"
 När användaren klickar på horses skall systemet:
 1.Göra en get request till /user/horses 
 2.Hämta all hästar som finns kopplade till användarens email.
@@ -42,12 +42,11 @@ När användaren klickar på horses skall systemet:
 |Om användaren klickar på en av hästarna skall man tas vidare till den hästens view   | Ja  |
 |Skall innehålla en add horse knapp   | Ja  |
 |Skall innehålla en edit horse knapp   | Nej  |
-|   |   |
-|   |   |
 
-AddHorse Skall spara default kriterier valda av användaren:
+
+AddHorse Skall förutom att spara ett nytt hästobjekt med namn, ålder, typ, härstammning osv även spara default bedömingskriterier för alla typer av träning.
 Design Kring hur kriterier skall sparas:
-Vid skapandet av en ny häst sätter man standard kriterier. Dessa läggs sedan till till alla de olika typer av "ridpass/träningspass" användaren har. Dessa skall senare gå att anpassa när man t-ex lägger till en ny träning, lägger man till en hoppträning med bedömingskriterierna "hoppa högt", "Takt" så skall de bli nya default för hoppning.
+Vid skapandet av en ny häst sätter man hur många standard kriterier man vill ha, samt vad dessa krriterier skall vara. Dessa läggs sedan till till alla de olika typer av "ridpass/träningspass" användaren har. Dessa skall senare gå att anpassa när man t-ex lägger till en ny träning, lägger man till en hoppträning med bedömingskriterierna "hoppa högt", "Takt" så skall de bli nya default för hoppning.
 
 Varje häst skall ha en array med objects som innehåller typ av träning och de kriterier ryttaren valt för denna typ.
 Denna array se ut som följer
@@ -61,7 +60,7 @@ crit2: "känstla,
 }]
 
 
-Sub nav AddPlan
+#### Sub nav AddPlan
 beroende på varifrån usern kommer skall addPlan se olika ut.
 Variation 1:
 Usern klickar på AddPlan ifrån Home calendern:
