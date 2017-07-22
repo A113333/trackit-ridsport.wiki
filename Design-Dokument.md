@@ -28,8 +28,8 @@ När användaren klickar på "home":
 
 ### Main nav "Horses"
 När användaren klickar på horses skall systemet:
-1.Göra en get request till /user/horses 
-2.Hämta all hästar som finns kopplade till användarens email.
+1. Göra en get request till /user/horses 
+2. Hämta all hästar som finns kopplade till användarens email.
 3. Svara med ett json objekt bestående av en array med alla userns hästar.
 4. Arrayen sparas lokalt för snabbare framtida laddning
 5. En template laddas till view, som har markupen för presentatioen av hästar
@@ -50,13 +50,20 @@ Vid skapandet av en ny häst sätter man hur många standard kriterier man vill 
 
 Varje häst skall ha en array med objects som innehåller typ av träning och de kriterier ryttaren valt för denna typ.
 Denna array se ut som följer
-[{type:hoppning,
+[{type:hoppning, 
+
 crit1: "takt",
+
 crit2: "känstla,
+
 osv: "osv", },
+
 {type:dressyr,
+
 crit1: "takt",
+
 crit2: "känstla,
+
 }]
 
 
