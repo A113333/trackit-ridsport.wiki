@@ -36,9 +36,16 @@
 
 ### Add plan id 3.1
 1. Användaren begär att lägga till en ny händelse
-2. Systemet presenterar ett formulär där användaren kan fylla i den nödvändiga information
+2. Systemet presenterar ett formulär(addPlanTemplate) där användaren kan fylla i den nödvändiga information
 3. Användaren fyller i och postar formuläret till plans/add
 4. Systemet sparar det nya eventet
+
+### show addPlan Template
+1 Skall kunna anropas med 3 parametrar: user, datum och häst,
+1.1 Om addPlan anropas utan datum, skall en datePicker visas
+1.1:1 Om addPlan anropas med datum skall denna ej visas
+1.1:2 Om Addplan anropas utan häst skall man kunna välja häst
+1.1:2 Im addplan andropas med häst skall denna ej visas
 
 ### Show plans
 1. Användaren gör en get request till /plans 
