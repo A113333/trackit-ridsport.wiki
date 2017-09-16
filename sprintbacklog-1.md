@@ -27,6 +27,5 @@ Denna vecka kommer jag fortsätta att implementera grundläggande funktionallite
 
 Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
 
-
-
 **Kommentarer till planeringen:**
+Kommentar efter produktionsättning : Behovet att hämta hästar och hästlistor försvann när jag började spara userobjectet localt, och valde att ha hästarna som en array i usern! Därav finns kraven inte kvar
