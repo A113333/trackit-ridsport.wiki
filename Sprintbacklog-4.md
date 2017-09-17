@@ -9,12 +9,13 @@ Detta ledde dock till att det blev rätt mycket mer jobb för att få det att fu
 ## Plannering
 | Krav	  | Uppgift	  | Skattad tid  | Verklig tid  |Status   |
 |---|---|---|---|---|
-|   |Färdigställa AddPlan template + tillhörande funktionallitet   | 5  |   |   |
-|   |Färdigställa "Home"| 5  |   |   |
-|   |Färdigställa "Logga Plan"   | 7  |   |   |
-|    | Totalt denna itteration:||Projekttotal: ||  
+|   |Färdigställa AddPlan template + tillhörande funktionallitet(valdation, dynamiskt antal bedömningspunkter) | 5  | klart  |
+|   |Färdigställa "Home"| 5  | 4   | klart   |
+|   |Färdigställa "Logga Plan"   | 7  |  6  |  klart |
+|   |Påbörja digrammodul   | 5  |  6  |  basen klar|
+|    | Totalt denna itteration:|21|Projekttotal: |118.5|  
 
-Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
+Kraven finns mer utförligt beskrivna under [Productbacklog](https://github.com/A113333/pt/wiki/Productbacklog)
 
 
 
