@@ -13,7 +13,7 @@ Postman har även andvändes en hel del för testning av API.
 |NAV  |Design samt implementering av navigationen,    | 7  | 5  | ok |
 |    | Totalt denna itteration:|22|Projekttotal: ||  
 
-Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
+Kraven finns mer utförligt beskrivna under [Productbacklog](https://github.com/A113333/pt/wiki/Productbacklog)
 
 
 
