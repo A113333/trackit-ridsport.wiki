@@ -1,10 +1,9 @@
 
 * [Post Mortem](https://github.com/1dv430/an223dn-project/wiki/PostMoretem) 
 * [Projektvision](https://github.com/1dv430/an223dn-project/wiki/Vision)
-* [Project backlog](https://github.com/1dv430/an223dn-project/wiki/Backlog)
+* [Project backlog](https://docs.google.com/document/d/e/2PACX-1vTxOduYpbLFlJpyyoIGmXRHsRI1NAQ0CZAmrdhJkOaDXGWJDukRDBgx6YHXTbkK8tl-K-9GBoTZZpV0/pub)
 * [Projektplan](https://github.com/1dv430/an223dn-project/wiki/Projektplan)
-* [Risklista](https://github.com/1dv430/an223dn-project/wiki/Risklist)
-* [Ordlista](https://github.com/1dv430/an223dn-project/wiki/Ordlista)
+* [Risklista](https://docs.google.com/document/d/e/2PACX-1vTbMq69puW9-ohzOrKVIFy4db7mlBjtZEob0cR2sf6SMTLlmEHKfUYDz3rOrXw9-p9jJWOeQ9FBpn1i/pub)
 * [Timelog](https://docs.google.com/document/d/e/2PACX-1vSJWazyYnxRiSvLYXp_KzV6MKRJHZfNT0miiJIYPMY1ybRXT1Uxt6yIsKrYmfX71meODYjYY_wuPySY/pub)
 
 ## Sprint Backlogs
@@ -22,8 +21,8 @@
 
 ## Testning
 
-* [Testspecifikation](https://github.com/1dv430/an223dn-project/wiki/Testspecc)
-
+* [Testspecifikation](https://docs.google.com/document/d/e/2PACX-1vTcGugvtjkPEy_2hpc-t9kSuL_Uxoi7-Bt4NbC-tNkjm00bsZ6tjiDAJb3Urr80tCyoeSZ7_FTS0uMP/pub)
+* [Testrapporter](https://docs.google.com/document/d/e/2PACX-1vS7OCGDWizLZiIjO-ZHFMknjhymlNzit1MHBXJewMeAe6XQvPWeT5HnMpmNn-8lFN0O0kPBxm-CURNW/pub)
 
 ## Applikationen
 
