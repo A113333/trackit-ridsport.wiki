@@ -1,1 +1,33 @@
-Welcome to the pt wiki!
+
+* [Post Mortem](https://github.com/1dv430/an223dn-project/wiki/PostMoretem) 
+* [Projektvision](https://github.com/1dv430/an223dn-project/wiki/Vision)
+* [Project backlog](https://github.com/1dv430/an223dn-project/wiki/Backlog)
+* [Projektplan](https://github.com/1dv430/an223dn-project/wiki/Projektplan)
+* [Risklista](https://github.com/1dv430/an223dn-project/wiki/Risklist)
+* [Ordlista](https://github.com/1dv430/an223dn-project/wiki/Ordlista)
+* [Timelog](https://docs.google.com/document/d/e/2PACX-1vSJWazyYnxRiSvLYXp_KzV6MKRJHZfNT0miiJIYPMY1ybRXT1Uxt6yIsKrYmfX71meODYjYY_wuPySY/pub)
+
+## Sprint Backlogs
+
+* [Iteration 1](https://github.com/A113333/pt/wiki/sprintbacklog-1)
+* [Iteration 2](https://github.com/A113333/pt/wiki/sprintbacklog-2)
+* [Iteration 3](https://github.com/A113333/pt/wiki/sprintbacklog-3)
+* [Iteration 4](https://github.com/A113333/pt/wiki/sprintbacklog-4)
+* [Iteration 5](https://github.com/A113333/pt/wiki/sprintbacklog-5)
+* [Iteration 6](hhttps://github.com/A113333/pt/wiki/sprintbacklog-6)
+* [Iteration 7](https://github.com/A113333/pt/wiki/sprintbacklog-7)
+* [Iteration 8](https://github.com/A113333/pt/wiki/sprintbacklog-8)
+* [Iteration 9](https://github.com/A113333/pt/wiki/sprintbacklog-9)
+
+
+## Testning
+
+* [Testspecifikation](https://github.com/1dv430/an223dn-project/wiki/Testspecc)
+
+
+## Applikationen
+
+* [Källkod]()
+* [Gillat Nyheter](http://46.101.230.107:3000/#/home)
+* [Arkitektur och systemdesign]()
+* [Demonstrationsfilm]()
