@@ -10,9 +10,9 @@ Detta ledde dock till att det blev rätt mycket mer jobb för att få det att fu
 | Krav	  | Uppgift	  | Skattad tid  | Verklig tid  |Status   |
 |---|---|---|---|---|
 |   |Färdigställa AddPlan template + tillhörande funktionallitet(valdation, dynamiskt antal bedömningspunkter) | 5  | klart  |
-|   |Färdigställa "Home"| 5  | 4   | klart   |
-|   |Färdigställa "Logga Plan"   | 7  |  6  |  klart |
-|   |Påbörja digrammodul   | 5  |  6  |  basen klar|
+|  1 |Färdigställa "Home"| 5  | 4   | klart   |
+|  3 |Färdigställa "Logga Plan"   | 7  |  6  |  klart |
+| -  |Påbörja digrammodul   | 5  |  6  |  basen klar|
 |    | Totalt denna itteration:|21|Projekttotal: |118.5|  
 
 Kraven finns mer utförligt beskrivna under [Productbacklog](https://github.com/A113333/pt/wiki/Productbacklog)
