@@ -13,7 +13,7 @@ Förra veckan flöt på väldigt bra, jag körde fast några gånger och fick l�
 |övrigt   | skapa design dokument för planerings funktionallitet  |5|  - | -|
 |    | Totalt denna itteration:|25.5|Projekttotal: |77.5|  
 
-Kraven finns mer utförligt beskrivna under [Baskrav](https://github.com/A113333/pt/wiki/Baskrav)
+Kraven finns mer utförligt beskrivna under [Productbacklog](https://github.com/A113333/pt/wiki/Productbacklog)
 
 **Kommentarer till planeringen:**
 
