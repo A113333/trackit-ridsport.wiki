@@ -1,8 +1,8 @@
 
 * [Post Mortem](https://github.com/1dv430/an223dn-project/wiki/PostMoretem) 
-* [Projektvision](https://github.com/1dv430/an223dn-project/wiki/Vision)
+* [Projektvision](https://github.com/1dv430/an223dn-project/wiki/Visondocument)
 * [Project backlog](https://docs.google.com/document/d/e/2PACX-1vTxOduYpbLFlJpyyoIGmXRHsRI1NAQ0CZAmrdhJkOaDXGWJDukRDBgx6YHXTbkK8tl-K-9GBoTZZpV0/pub)
-* [Projektplan](https://github.com/1dv430/an223dn-project/wiki/Projektplan)
+* [Projektplan](https://docs.google.com/document/d/e/2PACX-1vQlOC26PZ5fP7LJO-tDhRFpp8mv1njry_k1cTeeRlXq2CgxiKg0FFaW3W2OPdKJyZuNwMTjbmFOn2QF/pub)
 * [Risklista](https://docs.google.com/document/d/e/2PACX-1vTbMq69puW9-ohzOrKVIFy4db7mlBjtZEob0cR2sf6SMTLlmEHKfUYDz3rOrXw9-p9jJWOeQ9FBpn1i/pub)
 * [Timelog](https://docs.google.com/document/d/e/2PACX-1vSJWazyYnxRiSvLYXp_KzV6MKRJHZfNT0miiJIYPMY1ybRXT1Uxt6yIsKrYmfX71meODYjYY_wuPySY/pub)
 
