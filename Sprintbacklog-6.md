@@ -1,4 +1,6 @@
 **Sprint backlog Analys av föregående iteration:**
+Förra veckan gick väldigt bra, är särskilt nöjd med nav modulen.
+Han inte fixa allt som kom upp på användar test med åtgärdade det nödvändigaste.
 
 
 ## Plannering
