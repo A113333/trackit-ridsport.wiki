@@ -27,6 +27,6 @@
 ## Applikationen
 
 * [Källkod](https://github.com/A113333/pt)
-* [Trackit-ridsport.com](https://trackit-ridsport.com)
+* [Trackit-ridsport.com](http://trackit-ridsport.com)
 
 * [Demonstrationsfilm]()
