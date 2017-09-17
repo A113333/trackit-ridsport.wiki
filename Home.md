@@ -26,7 +26,7 @@
 
 ## Applikationen
 
-* [Källkod]()
-* [Gillat Nyheter](http://46.101.230.107:3000/#/home)
-* [Arkitektur och systemdesign]()
+* [Källkod](https://github.com/A113333/pt)
+* [Trackit-ridsport.com](www.trackit-ridsport.com)
+
 * [Demonstrationsfilm]()
