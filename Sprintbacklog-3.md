@@ -11,7 +11,7 @@ Postman har även andvändes en hel del för testning av API.
 | SPA |Färdigställa det nytillkommna SPA baskravet   | 10  | 13  | --  |
 |1.3   |Påbörja den visuella representationen av en häst   | 5  | 2  | ok  |
 |NAV  |Design samt implementering av navigationen,    | 7  | 5  | ok |
-|    | Totalt denna itteration:|22|Projekttotal: ||  
+|    | Totalt denna itteration:|22|Projekttotal: |97.5|  
 
 Kraven finns mer utförligt beskrivna under [Productbacklog](https://github.com/A113333/pt/wiki/Productbacklog)
 
