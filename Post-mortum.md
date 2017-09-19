@@ -1,56 +1,13 @@
 Av: Alexander Nilsson 2017-09-17
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-* 1.0 Abstrakt
-* 2.0 Inledning 
-* 2.1 Bakgrund: 
-* 3.0 Erfarenheter: 
-* 3.1 Posetiv Erfarenheter: 
-* 3.2 Negativa Erfarenheter: 
-* 4.0 Samanfattning: 
+** 1.0 Abstrakt**
+** 2.0 Inledning** 
+**2.1 Bakgrund**
+** 3.0 Erfarenheter**
+**3.1 Posetiv Erfarenheter**
+** 3.2 Negativa Erfarenheter**
+** 4.0 Samanfattning**
 
 ## 1.0 Abstrakt
 Detta är post morum rapport tillhörande projektet trackit-ridsport. Trackit-ridsport är en planerings och log applikation som skall hjälpa dig i ditt träningsupplägg.
@@ -88,14 +45,10 @@ Rapporten redogör för vad som bör bli bättre till nästa projekt, samt vad s
 Att planera och logga sin träning skall vara enkelt. Alla har hört att ett bra träningsupplägg och en bra träningsplanering ökar dina prestationer möjligheter. Men varför är det så få som faktiskt planerar och loggar sin träningspass? Jag tror att det har mycket att göra med att vi lever i en hektiskt tid. Det är väldigt få som tar sig de 10min per häst detta hade tagit.
 Men detta skall trackit hjälpa dig med. Att planera och logga ett pass tar endast ett par sekunder.
 Detta tack vara att du inte behöver skriva något, du väljer en dag, en häst, en typ av planering samt vilka punkter du vill logga den dagen sen är det klart!
+![planera](https://lh6.googleusercontent.com/koknNoeP1g-_4Srer3f6VcHsDZ4pH7YhkTPl7DIQsVAUM5i5NWEWZyDySUUtPhZzTU-3soxV1NqPj-zOYToeg_SfHW_fN-mJ9duXHPjFFdDNerjdcFMBJBVt_ZELYS-o9m8GSbFU)
 
 
-
-
-
-
-Att logga en planering är lika enkelt, välj den planeringen du vill logga och betygsätt dagens bedömningskrriterium: 
-
+Att logga en planering är lika enkelt, välj den planeringen du vill logga och betygsätt dagens bedömningskrriterium: ![logga](https://lh6.googleusercontent.com/ojDkFmsOUopOsEHtcHZfPxGD8t8JIKfy5sShKYxc6yUgdpHcML-3LSD6W6LiMQNtuIL_ks4eJ_eugHNOsfPVdMK2FKKFtcV_PYACmkNjFTMH_0jSgJdZ-PNP0ehOAwW33A5ufUcM)
 
 Applikationen är byggd som en webbapp. Det betyder att du aldrig behöver ladda hem något till din mobil, logga bara in på hemsidan så kan du använda appen fullt ut. 
 Jag ville dock bygga en webbapp med känslan av en native (framförallt till mobila enheter). Därför är appen byggde på det sättet att när du väl loggat in, så har du hämtat de flesta nödvändiga filerna. 
