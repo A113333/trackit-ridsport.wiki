@@ -13,7 +13,7 @@
 * [Iteration 3](https://github.com/A113333/pt/wiki/sprintbacklog-3)
 * [Iteration 4](https://github.com/A113333/pt/wiki/sprintbacklog-4)
 * [Iteration 5](https://github.com/A113333/pt/wiki/sprintbacklog-5)
-* [Iteration 6](hhttps://github.com/A113333/pt/wiki/sprintbacklog-6)
+* [Iteration 6](https://github.com/A113333/pt/wiki/sprintbacklog-6)
 * [Iteration 7](https://github.com/A113333/pt/wiki/sprintbacklog-7)
 * [Iteration 8](https://github.com/A113333/pt/wiki/sprintbacklog-8)
 * [Iteration 9](https://github.com/A113333/pt/wiki/sprintbacklog-9)
