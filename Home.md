@@ -1,5 +1,5 @@
 
-* [Post Mortem](https://github.com/1dv430/an223dn-project/wiki/PostMoretem) 
+* [Post Mortem](https://github.com/A113333/trackit-ridsport/wiki/Postmortum) 
 * [Projektvision](https://github.com/1dv430/an223dn-project/wiki/Visondocument)
 * [Project backlog](https://docs.google.com/document/d/e/2PACX-1vTxOduYpbLFlJpyyoIGmXRHsRI1NAQ0CZAmrdhJkOaDXGWJDukRDBgx6YHXTbkK8tl-K-9GBoTZZpV0/pub)
 * [Projektplan](https://docs.google.com/document/d/e/2PACX-1vQlOC26PZ5fP7LJO-tDhRFpp8mv1njry_k1cTeeRlXq2CgxiKg0FFaW3W2OPdKJyZuNwMTjbmFOn2QF/pub)
