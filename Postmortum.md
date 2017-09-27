@@ -1,13 +1,13 @@
 Av: Alexander Nilsson 2017-09-17
 
 
-** 1.0 Abstrakt**
-** 2.0 Inledning** 
-**2.1 Bakgrund**
-** 3.0 Erfarenheter**
-**3.1 Posetiv Erfarenheter**
-** 3.2 Negativa Erfarenheter**
-** 4.0 Samanfattning**
+* **1.0 Abstrakt**
+* **2.0 Inledning** 
+* **2.1 Bakgrund**
+* **3.0 Erfarenheter**
+* **3.1 Posetiv Erfarenheter**
+* **3.2 Negativa Erfarenheter**
+* **4.0 Samanfattning**
 
 ## 1.0 Abstrakt
 Detta är post morum rapport tillhörande projektet trackit-ridsport. Trackit-ridsport är en planerings och log applikation som skall hjälpa dig i ditt träningsupplägg.
